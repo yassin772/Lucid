@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-17T11:28:49.367115+00:00",
+  "generated_at": "2026-12-18T10:57:17.058637+00:00",
   "source": "ForexFactory live calendar via scheduled Lucid refresh",
   "summary_mode": "Calendar-derived",
   "disclaimer": "Lucid is for macro understanding and education. It does not provide financial advice, investment recommendations, or trading signals.",
   "market_story": {
-    "title": "GBP central bank communication is in focus",
-    "body": "The current calendar puts GBP, EUR, JPY in focus. Lucid keeps the view simple: what matters, why it matters, and what the market is watching.",
+    "title": "JPY central bank communication is in focus",
+    "body": "The current calendar puts JPY, GBP, USD, EUR in focus. Lucid keeps the view simple: what matters, why it matters, and what the market is watching.",
     "drivers": [
-      "GBP: Monetary Policy Summary",
-      "EUR: Monetary Policy Statement",
-      "EUR: ECB Press Conference"
+      "JPY: BOJ Press Conference",
+      "GBP: Retail Sales m/m",
+      "USD: Revised UoM Consumer Sentiment"
     ]
   },
   "macro_shock": null,
   "narrative_focus": {
     "theme": "central_bank_guidance",
-    "focus_currency": "GBP",
+    "focus_currency": "JPY",
     "headline": "Central bank guidance is in focus",
     "supporting_themes": [],
     "rationale": "Central bank communication is the clearest calendar-linked theme."
   },
   "macro_evolution": {
     "state": "event_test_ahead",
-    "summary": "BOJ Policy Rate is the next test for central bank guidance.",
+    "summary": "BOJ Press Conference is the next test for central bank guidance.",
     "primary_theme": "central_bank_guidance",
     "emerging_theme": null,
     "confidence": "medium"
@@ -31,44 +31,44 @@
     "USD": {
       "currency": "USD",
       "label": "Neutral",
-      "confidence": "Low",
-      "timeframe": "Mixed",
-      "headline": "No major event in focus",
+      "confidence": "Medium",
+      "timeframe": "Short-term",
+      "headline": "Consumer confidence is the main thing to watch",
       "reasons": [
-        "The calendar is quiet for this currency",
-        "The market is waiting for clearer economic data"
+        "Confidence affects how willing people are to spend",
+        "Whether households feel better or worse about the economy"
       ],
-      "invalidation": "This view changes when a new major event appears",
-      "insight": "There is no single fresh driver standing out right now",
-      "key_event": null
+      "invalidation": "This view changes if the event message is different from what the market expects",
+      "insight": "Falling confidence can point to weaker spending ahead",
+      "key_event": "Revised UoM Consumer Sentiment today · Medium impact"
     },
     "EUR": {
       "currency": "EUR",
       "label": "Neutral",
       "confidence": "Medium",
       "timeframe": "Short-term",
-      "headline": "The ECB is in focus",
+      "headline": "Fresh data is in focus",
       "reasons": [
-        "Central bank language can change how investors read the economy",
-        "The market is watching whether policy sounds more careful or more patient"
+        "This event may help explain this week's market mood",
+        "Whether the result changes the current economic story"
       ],
       "invalidation": "This view changes if the event message is different from what the market expects",
-      "insight": "The key is how the central bank explains growth and inflation",
-      "key_event": "Monetary Policy Statement today · High impact"
+      "insight": "The key is whether it makes the picture clearer",
+      "key_event": "EU Economic Summit today · Medium impact"
     },
     "GBP": {
       "currency": "GBP",
       "label": "Neutral",
       "confidence": "Medium",
       "timeframe": "Short-term",
-      "headline": "The BOE is in focus",
+      "headline": "Consumer spending is the main thing to watch",
       "reasons": [
-        "Central bank language can change how investors read the economy",
-        "The market is watching whether policy sounds more careful or more patient"
+        "Retail sales show whether consumers are still spending",
+        "Whether spending is rising or cooling"
       ],
       "invalidation": "This view changes if the event message is different from what the market expects",
-      "insight": "The key is how the central bank explains growth and inflation",
-      "key_event": "Monetary Policy Summary today · High impact"
+      "insight": "Consumer strength can support growth and the currency",
+      "key_event": "Retail Sales m/m today · Medium impact"
     },
     "JPY": {
       "currency": "JPY",
@@ -82,7 +82,7 @@
       ],
       "invalidation": "This view changes if the event message is different from what the market expects",
       "insight": "The key is how the central bank explains growth and inflation",
-      "key_event": "BOJ Policy Rate today · High impact"
+      "key_event": "BOJ Press Conference today · High impact"
     },
     "CHF": {
       "currency": "CHF",
@@ -150,18 +150,18 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Statement today · High impact",
-      "quote_key_event": null,
+      "base_key_event": "EU Economic Summit today · Medium impact",
+      "quote_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
       "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
-        "EUR: The ECB is in focus",
-        "USD: No major event in focus"
+        "EUR: Fresh data is in focus",
+        "USD: Consumer confidence is the main thing to watch"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "EUR/USD",
-        "theme": "policy",
+        "theme": "growth",
         "directional_state": "Mixed",
         "interaction_type": "mixed_macro_forces",
         "headline": "EUR and USD are being shaped by a similar macro driver.",
@@ -169,8 +169,8 @@
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
         "tension_summary": "EUR and USD are being shaped by a similar macro driver.",
-        "left_reason": "EUR is shaped by policy expectations",
-        "right_reason": "USD is shaped by policy expectations",
+        "left_reason": "EUR is shaped by its growth backdrop",
+        "right_reason": "USD is shaped by its growth backdrop",
         "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
       "tension_summary": "EUR and USD are being shaped by a similar macro driver.",
@@ -185,18 +185,18 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Summary today · High impact",
-      "quote_key_event": null,
+      "base_key_event": "Retail Sales m/m today · Medium impact",
+      "quote_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
       "has_key_event": true,
-      "narrative_focus_match": true,
+      "narrative_focus_match": false,
       "drivers": [
-        "GBP: The BOE is in focus",
-        "USD: No major event in focus"
+        "GBP: Consumer spending is the main thing to watch",
+        "USD: Consumer confidence is the main thing to watch"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "GBP/USD",
-        "theme": "policy",
+        "theme": "growth",
         "directional_state": "Mixed",
         "interaction_type": "mixed_macro_forces",
         "headline": "GBP and USD are being shaped by a similar macro driver.",
@@ -204,8 +204,8 @@
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
         "tension_summary": "GBP and USD are being shaped by a similar macro driver.",
-        "left_reason": "GBP is shaped by policy expectations",
-        "right_reason": "USD is shaped by policy expectations",
+        "left_reason": "GBP is shaped by its growth backdrop",
+        "right_reason": "USD is shaped by its growth backdrop",
         "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
       "tension_summary": "GBP and USD are being shaped by a similar macro driver.",
@@ -220,31 +220,31 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": null,
-      "quote_key_event": "BOJ Policy Rate today · High impact",
+      "base_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
+      "quote_key_event": "BOJ Press Conference today · High impact",
       "has_key_event": true,
-      "narrative_focus_match": false,
+      "narrative_focus_match": true,
       "drivers": [
-        "USD: No major event in focus",
+        "USD: Consumer confidence is the main thing to watch",
         "JPY: The BOJ is in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "USD/JPY",
-        "theme": "policy",
+        "theme": "policy_growth",
         "directional_state": "Mixed",
-        "interaction_type": "mixed_macro_forces",
-        "headline": "USD and JPY are being shaped by a similar macro driver.",
-        "rationale": "USD and JPY do not show one clean relational theme yet.",
+        "interaction_type": "policy_vs_growth",
+        "headline": "The US's growth picture is set against the yen policy expectations.",
+        "rationale": "The pair is easier to read through the gap between policy support and growth pressure.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "USD and JPY are being shaped by a similar macro driver.",
-        "left_reason": "USD is shaped by policy expectations",
+        "tension_summary": "The US's growth picture is set against the yen policy expectations.",
+        "left_reason": "USD is shaped by its growth backdrop",
         "right_reason": "JPY is shaped by policy expectations",
-        "interaction_reason": "The relationship is still mixed rather than one-sided."
+        "interaction_reason": "The pair is easier to read through the gap between policy support and growth pressure."
       },
-      "tension_summary": "USD and JPY are being shaped by a similar macro driver.",
-      "interaction_reason": "The relationship is still mixed rather than one-sided.",
+      "tension_summary": "The US's growth picture is set against the yen policy expectations.",
+      "interaction_reason": "The pair is easier to read through the gap between policy support and growth pressure.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -255,31 +255,31 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": null,
+      "base_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
       "quote_key_event": null,
-      "has_key_event": false,
+      "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
-        "USD: No major event in focus",
+        "USD: Consumer confidence is the main thing to watch",
         "CHF: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "USD/CHF",
-        "theme": "risk_mood",
+        "theme": "macro_backdrop",
         "directional_state": "Mixed",
-        "interaction_type": "policy_vs_safe_haven",
-        "headline": "US policy expectations sit against the franc's sensitivity to defensive market mood.",
-        "rationale": "The pair links rate expectations with defensive market mood.",
+        "interaction_type": "mixed_macro_forces",
+        "headline": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+        "rationale": "USD and CHF do not show one clean relational theme yet.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "US policy expectations sit against the franc's sensitivity to defensive market mood.",
-        "left_reason": "USD is shaped by policy expectations",
+        "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+        "left_reason": "USD is shaped by its growth backdrop",
         "right_reason": "CHF is shaped by market mood",
-        "interaction_reason": "The pair links rate expectations with defensive market mood."
+        "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
-      "tension_summary": "US policy expectations sit against the franc's sensitivity to defensive market mood.",
-      "interaction_reason": "The pair links rate expectations with defensive market mood.",
+      "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+      "interaction_reason": "The relationship is still mixed rather than one-sided.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -291,30 +291,30 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": null,
-      "has_key_event": false,
+      "quote_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
+      "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
         "AUD: No major event in focus",
-        "USD: No major event in focus"
+        "USD: Consumer confidence is the main thing to watch"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "AUD/USD",
         "theme": "global_demand",
         "directional_state": "Mixed",
-        "interaction_type": "global_demand_vs_policy",
-        "headline": "Global demand sensitivity in AUD meets US policy expectations.",
-        "rationale": "The pair links global demand sensitivity with policy expectations.",
+        "interaction_type": "growth_vs_global_demand",
+        "headline": "Global demand sensitivity in AUD differs from the US's growth picture.",
+        "rationale": "The pair links local growth pressure with global demand sensitivity.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "Global demand sensitivity in AUD meets US policy expectations.",
+        "tension_summary": "Global demand sensitivity in AUD differs from the US's growth picture.",
         "left_reason": "AUD is shaped by global demand",
-        "right_reason": "USD is shaped by policy expectations",
-        "interaction_reason": "The pair links global demand sensitivity with policy expectations."
+        "right_reason": "USD is shaped by its growth backdrop",
+        "interaction_reason": "The pair links local growth pressure with global demand sensitivity."
       },
-      "tension_summary": "Global demand sensitivity in AUD meets US policy expectations.",
-      "interaction_reason": "The pair links global demand sensitivity with policy expectations.",
+      "tension_summary": "Global demand sensitivity in AUD differs from the US's growth picture.",
+      "interaction_reason": "The pair links local growth pressure with global demand sensitivity.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -325,12 +325,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": null,
+      "base_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
       "quote_key_event": null,
-      "has_key_event": false,
+      "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
-        "USD: No major event in focus",
+        "USD: Consumer confidence is the main thing to watch",
         "CAD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -344,7 +344,7 @@
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
         "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
-        "left_reason": "USD is shaped by policy expectations",
+        "left_reason": "USD is shaped by its growth backdrop",
         "right_reason": "CAD is shaped by oil and demand",
         "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
@@ -361,30 +361,30 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": null,
-      "has_key_event": false,
+      "quote_key_event": "Revised UoM Consumer Sentiment today · Medium impact",
+      "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
         "NZD: No major event in focus",
-        "USD: No major event in focus"
+        "USD: Consumer confidence is the main thing to watch"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "NZD/USD",
         "theme": "global_demand",
         "directional_state": "Mixed",
-        "interaction_type": "global_demand_vs_policy",
-        "headline": "Global demand sensitivity in NZD meets US policy expectations.",
-        "rationale": "The pair links global demand sensitivity with policy expectations.",
+        "interaction_type": "growth_vs_global_demand",
+        "headline": "Global demand sensitivity in NZD differs from the US's growth picture.",
+        "rationale": "The pair links local growth pressure with global demand sensitivity.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "Global demand sensitivity in NZD meets US policy expectations.",
+        "tension_summary": "Global demand sensitivity in NZD differs from the US's growth picture.",
         "left_reason": "NZD is shaped by global demand",
-        "right_reason": "USD is shaped by policy expectations",
-        "interaction_reason": "The pair links global demand sensitivity with policy expectations."
+        "right_reason": "USD is shaped by its growth backdrop",
+        "interaction_reason": "The pair links local growth pressure with global demand sensitivity."
       },
-      "tension_summary": "Global demand sensitivity in NZD meets US policy expectations.",
-      "interaction_reason": "The pair links global demand sensitivity with policy expectations.",
+      "tension_summary": "Global demand sensitivity in NZD differs from the US's growth picture.",
+      "interaction_reason": "The pair links local growth pressure with global demand sensitivity.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -395,18 +395,18 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Statement today · High impact",
-      "quote_key_event": "Monetary Policy Summary today · High impact",
+      "base_key_event": "EU Economic Summit today · Medium impact",
+      "quote_key_event": "Retail Sales m/m today · Medium impact",
       "has_key_event": true,
-      "narrative_focus_match": true,
+      "narrative_focus_match": false,
       "drivers": [
-        "EUR: The ECB is in focus",
-        "GBP: The BOE is in focus"
+        "EUR: Fresh data is in focus",
+        "GBP: Consumer spending is the main thing to watch"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "EUR/GBP",
-        "theme": "policy",
+        "theme": "growth",
         "directional_state": "Mixed",
         "interaction_type": "mixed_macro_forces",
         "headline": "EUR and GBP are being shaped by a similar macro driver.",
@@ -414,8 +414,8 @@
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
         "tension_summary": "EUR and GBP are being shaped by a similar macro driver.",
-        "left_reason": "EUR is shaped by policy expectations",
-        "right_reason": "GBP is shaped by policy expectations",
+        "left_reason": "EUR is shaped by its growth backdrop",
+        "right_reason": "GBP is shaped by its growth backdrop",
         "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
       "tension_summary": "EUR and GBP are being shaped by a similar macro driver.",
@@ -430,31 +430,31 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Statement today · High impact",
-      "quote_key_event": "BOJ Policy Rate today · High impact",
+      "base_key_event": "EU Economic Summit today · Medium impact",
+      "quote_key_event": "BOJ Press Conference today · High impact",
       "has_key_event": true,
-      "narrative_focus_match": false,
+      "narrative_focus_match": true,
       "drivers": [
-        "EUR: The ECB is in focus",
+        "EUR: Fresh data is in focus",
         "JPY: The BOJ is in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "EUR/JPY",
-        "theme": "policy",
+        "theme": "policy_growth",
         "directional_state": "Mixed",
-        "interaction_type": "mixed_macro_forces",
-        "headline": "EUR and JPY are being shaped by a similar macro driver.",
-        "rationale": "EUR and JPY do not show one clean relational theme yet.",
+        "interaction_type": "policy_vs_growth",
+        "headline": "Europe's growth picture is set against the yen policy expectations.",
+        "rationale": "The pair is easier to read through the gap between policy support and growth pressure.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "EUR and JPY are being shaped by a similar macro driver.",
-        "left_reason": "EUR is shaped by policy expectations",
+        "tension_summary": "Europe's growth picture is set against the yen policy expectations.",
+        "left_reason": "EUR is shaped by its growth backdrop",
         "right_reason": "JPY is shaped by policy expectations",
-        "interaction_reason": "The relationship is still mixed rather than one-sided."
+        "interaction_reason": "The pair is easier to read through the gap between policy support and growth pressure."
       },
-      "tension_summary": "EUR and JPY are being shaped by a similar macro driver.",
-      "interaction_reason": "The relationship is still mixed rather than one-sided.",
+      "tension_summary": "Europe's growth picture is set against the yen policy expectations.",
+      "interaction_reason": "The pair is easier to read through the gap between policy support and growth pressure.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -465,31 +465,31 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Summary today · High impact",
-      "quote_key_event": "BOJ Policy Rate today · High impact",
+      "base_key_event": "Retail Sales m/m today · Medium impact",
+      "quote_key_event": "BOJ Press Conference today · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
-        "GBP: The BOE is in focus",
+        "GBP: Consumer spending is the main thing to watch",
         "JPY: The BOJ is in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "GBP/JPY",
-        "theme": "policy",
+        "theme": "policy_growth",
         "directional_state": "Mixed",
-        "interaction_type": "mixed_macro_forces",
-        "headline": "GBP and JPY are being shaped by a similar macro driver.",
-        "rationale": "GBP and JPY do not show one clean relational theme yet.",
+        "interaction_type": "policy_vs_growth",
+        "headline": "The UK's growth picture is set against the yen policy expectations.",
+        "rationale": "The pair is easier to read through the gap between policy support and growth pressure.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "GBP and JPY are being shaped by a similar macro driver.",
-        "left_reason": "GBP is shaped by policy expectations",
+        "tension_summary": "The UK's growth picture is set against the yen policy expectations.",
+        "left_reason": "GBP is shaped by its growth backdrop",
         "right_reason": "JPY is shaped by policy expectations",
-        "interaction_reason": "The relationship is still mixed rather than one-sided."
+        "interaction_reason": "The pair is easier to read through the gap between policy support and growth pressure."
       },
-      "tension_summary": "GBP and JPY are being shaped by a similar macro driver.",
-      "interaction_reason": "The relationship is still mixed rather than one-sided.",
+      "tension_summary": "The UK's growth picture is set against the yen policy expectations.",
+      "interaction_reason": "The pair is easier to read through the gap between policy support and growth pressure.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -500,12 +500,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Statement today · High impact",
+      "base_key_event": "EU Economic Summit today · Medium impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
-        "EUR: The ECB is in focus",
+        "EUR: Fresh data is in focus",
         "AUD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -513,18 +513,18 @@
         "pair": "EUR/AUD",
         "theme": "global_demand",
         "directional_state": "Mixed",
-        "interaction_type": "global_demand_vs_policy",
-        "headline": "Europe policy expectations meet global demand sensitivity in AUD.",
-        "rationale": "The pair links global demand sensitivity with policy expectations.",
+        "interaction_type": "growth_vs_global_demand",
+        "headline": "Europe's growth picture differs from global demand sensitivity in AUD.",
+        "rationale": "The pair links local growth pressure with global demand sensitivity.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "Europe policy expectations meet global demand sensitivity in AUD.",
-        "left_reason": "EUR is shaped by policy expectations",
+        "tension_summary": "Europe's growth picture differs from global demand sensitivity in AUD.",
+        "left_reason": "EUR is shaped by its growth backdrop",
         "right_reason": "AUD is shaped by global demand",
-        "interaction_reason": "The pair links global demand sensitivity with policy expectations."
+        "interaction_reason": "The pair links local growth pressure with global demand sensitivity."
       },
-      "tension_summary": "Europe policy expectations meet global demand sensitivity in AUD.",
-      "interaction_reason": "The pair links global demand sensitivity with policy expectations.",
+      "tension_summary": "Europe's growth picture differs from global demand sensitivity in AUD.",
+      "interaction_reason": "The pair links local growth pressure with global demand sensitivity.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -535,12 +535,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Statement today · High impact",
+      "base_key_event": "EU Economic Summit today · Medium impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
-        "EUR: The ECB is in focus",
+        "EUR: Fresh data is in focus",
         "CAD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -554,7 +554,7 @@
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
         "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
-        "left_reason": "EUR is shaped by policy expectations",
+        "left_reason": "EUR is shaped by its growth backdrop",
         "right_reason": "CAD is shaped by oil and demand",
         "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
@@ -570,12 +570,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Summary today · High impact",
+      "base_key_event": "Retail Sales m/m today · Medium impact",
       "quote_key_event": null,
       "has_key_event": true,
-      "narrative_focus_match": true,
+      "narrative_focus_match": false,
       "drivers": [
-        "GBP: The BOE is in focus",
+        "GBP: Consumer spending is the main thing to watch",
         "AUD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -583,18 +583,18 @@
         "pair": "GBP/AUD",
         "theme": "global_demand",
         "directional_state": "Mixed",
-        "interaction_type": "global_demand_vs_policy",
-        "headline": "UK policy expectations meet global demand sensitivity in AUD.",
-        "rationale": "The pair links global demand sensitivity with policy expectations.",
+        "interaction_type": "growth_vs_global_demand",
+        "headline": "The UK's growth picture differs from global demand sensitivity in AUD.",
+        "rationale": "The pair links local growth pressure with global demand sensitivity.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "UK policy expectations meet global demand sensitivity in AUD.",
-        "left_reason": "GBP is shaped by policy expectations",
+        "tension_summary": "The UK's growth picture differs from global demand sensitivity in AUD.",
+        "left_reason": "GBP is shaped by its growth backdrop",
         "right_reason": "AUD is shaped by global demand",
-        "interaction_reason": "The pair links global demand sensitivity with policy expectations."
+        "interaction_reason": "The pair links local growth pressure with global demand sensitivity."
       },
-      "tension_summary": "UK policy expectations meet global demand sensitivity in AUD.",
-      "interaction_reason": "The pair links global demand sensitivity with policy expectations.",
+      "tension_summary": "The UK's growth picture differs from global demand sensitivity in AUD.",
+      "interaction_reason": "The pair links local growth pressure with global demand sensitivity.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -606,9 +606,9 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "BOJ Policy Rate today · High impact",
+      "quote_key_event": "BOJ Press Conference today · High impact",
       "has_key_event": true,
-      "narrative_focus_match": false,
+      "narrative_focus_match": true,
       "drivers": [
         "AUD: No major event in focus",
         "JPY: The BOJ is in focus"
@@ -641,9 +641,9 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "BOJ Policy Rate today · High impact",
+      "quote_key_event": "BOJ Press Conference today · High impact",
       "has_key_event": true,
-      "narrative_focus_match": false,
+      "narrative_focus_match": true,
       "drivers": [
         "NZD: No major event in focus",
         "JPY: The BOJ is in focus"
@@ -675,31 +675,31 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Summary today · High impact",
+      "base_key_event": "Retail Sales m/m today · Medium impact",
       "quote_key_event": null,
       "has_key_event": true,
-      "narrative_focus_match": true,
+      "narrative_focus_match": false,
       "drivers": [
-        "GBP: The BOE is in focus",
+        "GBP: Consumer spending is the main thing to watch",
         "CHF: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "GBP/CHF",
-        "theme": "risk_mood",
+        "theme": "macro_backdrop",
         "directional_state": "Mixed",
-        "interaction_type": "policy_vs_safe_haven",
-        "headline": "UK policy expectations sit against the franc's sensitivity to defensive market mood.",
-        "rationale": "The pair links rate expectations with defensive market mood.",
+        "interaction_type": "mixed_macro_forces",
+        "headline": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+        "rationale": "GBP and CHF do not show one clean relational theme yet.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "UK policy expectations sit against the franc's sensitivity to defensive market mood.",
-        "left_reason": "GBP is shaped by policy expectations",
+        "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+        "left_reason": "GBP is shaped by its growth backdrop",
         "right_reason": "CHF is shaped by market mood",
-        "interaction_reason": "The pair links rate expectations with defensive market mood."
+        "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
-      "tension_summary": "UK policy expectations sit against the franc's sensitivity to defensive market mood.",
-      "interaction_reason": "The pair links rate expectations with defensive market mood.",
+      "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+      "interaction_reason": "The relationship is still mixed rather than one-sided.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -710,31 +710,31 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Statement today · High impact",
+      "base_key_event": "EU Economic Summit today · Medium impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": false,
       "drivers": [
-        "EUR: The ECB is in focus",
+        "EUR: Fresh data is in focus",
         "CHF: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
         "pair": "EUR/CHF",
-        "theme": "risk_mood",
+        "theme": "macro_backdrop",
         "directional_state": "Mixed",
-        "interaction_type": "policy_vs_safe_haven",
-        "headline": "Europe policy expectations sit against the franc's sensitivity to defensive market mood.",
-        "rationale": "The pair links rate expectations with defensive market mood.",
+        "interaction_type": "mixed_macro_forces",
+        "headline": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+        "rationale": "EUR and CHF do not show one clean relational theme yet.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "Europe policy expectations sit against the franc's sensitivity to defensive market mood.",
-        "left_reason": "EUR is shaped by policy expectations",
+        "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+        "left_reason": "EUR is shaped by its growth backdrop",
         "right_reason": "CHF is shaped by market mood",
-        "interaction_reason": "The pair links rate expectations with defensive market mood."
+        "interaction_reason": "The relationship is still mixed rather than one-sided."
       },
-      "tension_summary": "Europe policy expectations sit against the franc's sensitivity to defensive market mood.",
-      "interaction_reason": "The pair links rate expectations with defensive market mood.",
+      "tension_summary": "These two currencies are being shaped by different macro forces, but the contrast is not clean enough yet.",
+      "interaction_reason": "The relationship is still mixed rather than one-sided.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     },
     {
@@ -781,9 +781,9 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "BOJ Policy Rate today · High impact",
+      "quote_key_event": "BOJ Press Conference today · High impact",
       "has_key_event": true,
-      "narrative_focus_match": false,
+      "narrative_focus_match": true,
       "drivers": [
         "CAD: No major event in focus",
         "JPY: The BOJ is in focus"
@@ -815,12 +815,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "Monetary Policy Summary today · High impact",
+      "base_key_event": "Retail Sales m/m today · Medium impact",
       "quote_key_event": null,
       "has_key_event": true,
-      "narrative_focus_match": true,
+      "narrative_focus_match": false,
       "drivers": [
-        "GBP: The BOE is in focus",
+        "GBP: Consumer spending is the main thing to watch",
         "NZD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -828,100 +828,30 @@
         "pair": "GBP/NZD",
         "theme": "global_demand",
         "directional_state": "Mixed",
-        "interaction_type": "global_demand_vs_policy",
-        "headline": "UK policy expectations meet global demand sensitivity in NZD.",
-        "rationale": "The pair links global demand sensitivity with policy expectations.",
+        "interaction_type": "growth_vs_global_demand",
+        "headline": "The UK's growth picture differs from global demand sensitivity in NZD.",
+        "rationale": "The pair links local growth pressure with global demand sensitivity.",
         "what_changes_this": "A clearer shift in one side would make the pair easier to read.",
         "dominant_currency": null,
-        "tension_summary": "UK policy expectations meet global demand sensitivity in NZD.",
-        "left_reason": "GBP is shaped by policy expectations",
+        "tension_summary": "The UK's growth picture differs from global demand sensitivity in NZD.",
+        "left_reason": "GBP is shaped by its growth backdrop",
         "right_reason": "NZD is shaped by global demand",
-        "interaction_reason": "The pair links global demand sensitivity with policy expectations."
+        "interaction_reason": "The pair links local growth pressure with global demand sensitivity."
       },
-      "tension_summary": "UK policy expectations meet global demand sensitivity in NZD.",
-      "interaction_reason": "The pair links global demand sensitivity with policy expectations.",
+      "tension_summary": "The UK's growth picture differs from global demand sensitivity in NZD.",
+      "interaction_reason": "The pair links local growth pressure with global demand sensitivity.",
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     }
   ],
   "lucid_events": [
-    {
-      "date": "2026-12-17",
-      "currency": "GBP",
-      "title": "Monetary Policy Summary",
-      "event_type": "INTEREST_RATE",
-      "importance": "high",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": false,
-      "speaker": null,
-      "why_it_matters": "Rate decisions shape how attractive a currency feels",
-      "market_focus": "The decision and the wording around future policy",
-      "insight": "Simple language from the central bank can matter more than the rate itself"
-    },
-    {
-      "date": "2026-12-17",
-      "currency": "EUR",
-      "title": "Monetary Policy Statement",
-      "event_type": "INTEREST_RATE",
-      "importance": "high",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": true,
-      "speaker": null,
-      "why_it_matters": "Central bank speeches help explain policy between meetings",
-      "market_focus": "Whether the speaker sounds worried about inflation or growth",
-      "insight": "The comments matter when they make the outlook clearer"
-    },
-    {
-      "date": "2026-12-17",
-      "currency": "EUR",
-      "title": "ECB Press Conference",
-      "event_type": "ECB",
-      "importance": "high",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": true,
-      "speaker": null,
-      "why_it_matters": "Central bank speeches help explain policy between meetings",
-      "market_focus": "Whether the speaker sounds worried about inflation or growth",
-      "insight": "The comments matter when they make the outlook clearer"
-    },
-    {
-      "date": "2026-12-17",
-      "currency": "JPY",
-      "title": "BOJ Policy Rate",
-      "event_type": "BOJ",
-      "importance": "high",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": false,
-      "speaker": null,
-      "why_it_matters": "The BOJ can quickly change how investors view the yen",
-      "market_focus": "Whether Japan is ready for higher rates",
-      "insight": "The yen is sensitive to even small policy changes"
-    },
-    {
-      "date": "2026-12-17",
-      "currency": "JPY",
-      "title": "Monetary Policy Statement",
-      "event_type": "INTEREST_RATE",
-      "importance": "high",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": true,
-      "speaker": null,
-      "why_it_matters": "Central bank speeches help explain policy between meetings",
-      "market_focus": "Whether the speaker sounds worried about inflation or growth",
-      "insight": "The comments matter when they make the outlook clearer"
-    },
     {
       "date": "2026-12-18",
       "currency": "JPY",
       "title": "BOJ Press Conference",
       "event_type": "BOJ",
       "importance": "high",
-      "timing_label": "Tomorrow",
-      "is_today": false,
+      "timing_label": "Today",
+      "is_today": true,
       "is_cb_speech": true,
       "speaker": null,
       "why_it_matters": "Central bank speeches help explain policy between meetings",
@@ -934,13 +864,55 @@
       "title": "Retail Sales m/m",
       "event_type": "RETAIL_SALES",
       "importance": "medium",
-      "timing_label": "Tomorrow",
-      "is_today": false,
+      "timing_label": "Today",
+      "is_today": true,
       "is_cb_speech": false,
       "speaker": null,
       "why_it_matters": "Retail sales show whether consumers are still spending",
       "market_focus": "Whether spending is rising or cooling",
       "insight": "Consumer strength can support growth and the currency"
+    },
+    {
+      "date": "2026-12-18",
+      "currency": "USD",
+      "title": "Revised UoM Consumer Sentiment",
+      "event_type": "CONSUMER_CONFIDENCE",
+      "importance": "medium",
+      "timing_label": "Today",
+      "is_today": true,
+      "is_cb_speech": false,
+      "speaker": null,
+      "why_it_matters": "Confidence affects how willing people are to spend",
+      "market_focus": "Whether households feel better or worse about the economy",
+      "insight": "Falling confidence can point to weaker spending ahead"
+    },
+    {
+      "date": "2026-12-18",
+      "currency": "EUR",
+      "title": "EU Economic Summit",
+      "event_type": "OTHER",
+      "importance": "medium",
+      "timing_label": "Today",
+      "is_today": true,
+      "is_cb_speech": false,
+      "speaker": null,
+      "why_it_matters": "This event may help explain this week's market mood",
+      "market_focus": "Whether the result changes the current economic story",
+      "insight": "The key is whether it makes the picture clearer"
+    },
+    {
+      "date": "2026-12-18",
+      "currency": "USD",
+      "title": "Revised UoM Inflation Expectations",
+      "event_type": "OTHER",
+      "importance": "medium",
+      "timing_label": "Today",
+      "is_today": true,
+      "is_cb_speech": false,
+      "speaker": null,
+      "why_it_matters": "This event may help explain this week's market mood",
+      "market_focus": "Whether the result changes the current economic story",
+      "insight": "The key is whether it makes the picture clearer"
     }
   ]
 }
