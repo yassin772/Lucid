@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:56:58.441955+00:00",
+  "generated_at": "2026-12-29T13:20:36.760163+00:00",
   "source": "ForexFactory live calendar via scheduled Lucid refresh",
   "summary_mode": "Calendar-derived",
   "disclaimer": "Lucid is for macro understanding and education. It does not provide financial advice, investment recommendations, or trading signals.",
@@ -7,7 +7,6 @@
     "title": "USD central bank communication is in focus",
     "body": "The current calendar puts USD in focus. Lucid keeps the view simple: what matters, why it matters, and what the market is watching.",
     "drivers": [
-      "USD: President Trump Speaks",
       "USD: FOMC Meeting Minutes"
     ]
   },
@@ -41,7 +40,7 @@
       ],
       "invalidation": "This view changes if the event message is different from what the market expects",
       "insight": "The key is how the central bank explains growth and inflation",
-      "key_event": "President Trump Speaks today · Medium impact"
+      "key_event": "FOMC Meeting Minutes tomorrow · High impact"
     },
     "EUR": {
       "currency": "EUR",
@@ -152,7 +151,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "President Trump Speaks today · Medium impact",
+      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -187,7 +186,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "President Trump Speaks today · Medium impact",
+      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -221,7 +220,7 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "President Trump Speaks today · Medium impact",
+      "base_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": true,
@@ -256,7 +255,7 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "President Trump Speaks today · Medium impact",
+      "base_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": true,
@@ -292,7 +291,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "President Trump Speaks today · Medium impact",
+      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -326,7 +325,7 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "President Trump Speaks today · Medium impact",
+      "base_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": true,
@@ -362,7 +361,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "President Trump Speaks today · Medium impact",
+      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -846,26 +845,12 @@
   ],
   "lucid_events": [
     {
-      "date": "2026-12-28",
-      "currency": "USD",
-      "title": "President Trump Speaks",
-      "event_type": "OTHER",
-      "importance": "medium",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": true,
-      "speaker": null,
-      "why_it_matters": "Central bank speeches help explain policy between meetings",
-      "market_focus": "Whether the speaker sounds worried about inflation or growth",
-      "insight": "The comments matter when they make the outlook clearer"
-    },
-    {
       "date": "2026-12-30",
       "currency": "USD",
       "title": "FOMC Meeting Minutes",
       "event_type": "FOMC",
       "importance": "high",
-      "timing_label": "In 2 days",
+      "timing_label": "Tomorrow",
       "is_today": false,
       "is_cb_speech": false,
       "speaker": null,
