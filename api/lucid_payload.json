@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:20:36.760163+00:00",
+  "generated_at": "2026-12-30T12:35:18.553582+00:00",
   "source": "ForexFactory live calendar via scheduled Lucid refresh",
   "summary_mode": "Calendar-derived",
   "disclaimer": "Lucid is for macro understanding and education. It does not provide financial advice, investment recommendations, or trading signals.",
@@ -40,7 +40,7 @@
       ],
       "invalidation": "This view changes if the event message is different from what the market expects",
       "insight": "The key is how the central bank explains growth and inflation",
-      "key_event": "FOMC Meeting Minutes tomorrow · High impact"
+      "key_event": "FOMC Meeting Minutes today · High impact"
     },
     "EUR": {
       "currency": "EUR",
@@ -151,7 +151,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "quote_key_event": "FOMC Meeting Minutes today · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -186,7 +186,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "quote_key_event": "FOMC Meeting Minutes today · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -220,7 +220,7 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "base_key_event": "FOMC Meeting Minutes today · High impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": true,
@@ -255,7 +255,7 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "base_key_event": "FOMC Meeting Minutes today · High impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": true,
@@ -291,7 +291,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "quote_key_event": "FOMC Meeting Minutes today · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -325,7 +325,7 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "base_key_event": "FOMC Meeting Minutes today · High impact",
       "quote_key_event": null,
       "has_key_event": true,
       "narrative_focus_match": true,
@@ -361,7 +361,7 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes tomorrow · High impact",
+      "quote_key_event": "FOMC Meeting Minutes today · High impact",
       "has_key_event": true,
       "narrative_focus_match": true,
       "drivers": [
@@ -850,8 +850,8 @@
       "title": "FOMC Meeting Minutes",
       "event_type": "FOMC",
       "importance": "high",
-      "timing_label": "Tomorrow",
-      "is_today": false,
+      "timing_label": "Today",
+      "is_today": true,
       "is_cb_speech": false,
       "speaker": null,
       "why_it_matters": "The Fed can change how attractive the dollar feels",
