@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30T12:35:18.553582+00:00",
+  "generated_at": "2026-12-31T12:53:58.847155+00:00",
   "source": "ForexFactory live calendar via scheduled Lucid refresh",
   "summary_mode": "Calendar-derived",
   "disclaimer": "Lucid is for macro understanding and education. It does not provide financial advice, investment recommendations, or trading signals.",
   "market_story": {
-    "title": "USD central bank communication is in focus",
-    "body": "The current calendar puts USD in focus. Lucid keeps the view simple: what matters, why it matters, and what the market is watching.",
+    "title": "The market is waiting for new data",
+    "body": "No major high or medium importance event stands out in the current calendar.",
     "drivers": [
-      "USD: FOMC Meeting Minutes"
+      "The calendar is quiet",
+      "Currencies need clearer economic data",
+      "Central bank language remains important"
     ]
   },
   "macro_shock": null,
   "narrative_focus": {
-    "theme": "us_policy",
-    "focus_currency": "USD",
-    "headline": "Fed policy remains the main macro anchor",
-    "supporting_themes": [
-      "central_bank_guidance"
-    ],
-    "rationale": "Policy expectations remain the strongest structural channel in the current payload."
+    "theme": "global_macro_backdrop",
+    "focus_currency": null,
+    "headline": "The market is waiting for clearer macro direction",
+    "supporting_themes": [],
+    "rationale": "No single theme is strong enough to stand out clearly."
   },
   "macro_evolution": {
-    "state": "event_test_ahead",
-    "summary": "FOMC Meeting Minutes is the next test for US policy expectations.",
-    "primary_theme": "us_policy",
+    "state": "stable",
+    "summary": "The macro regime is largely unchanged.",
+    "primary_theme": "global_macro_backdrop",
     "emerging_theme": null,
     "confidence": "medium"
   },
@@ -31,16 +31,16 @@
     "USD": {
       "currency": "USD",
       "label": "Neutral",
-      "confidence": "Medium",
-      "timeframe": "Short-term",
-      "headline": "The Fed is in focus",
+      "confidence": "Low",
+      "timeframe": "Mixed",
+      "headline": "No major event in focus",
       "reasons": [
-        "Central bank language can change how investors read the economy",
-        "The market is watching whether policy sounds more careful or more patient"
+        "The calendar is quiet for this currency",
+        "The market is waiting for clearer economic data"
       ],
-      "invalidation": "This view changes if the event message is different from what the market expects",
-      "insight": "The key is how the central bank explains growth and inflation",
-      "key_event": "FOMC Meeting Minutes today · High impact"
+      "invalidation": "This view changes when a new major event appears",
+      "insight": "There is no single fresh driver standing out right now",
+      "key_event": null
     },
     "EUR": {
       "currency": "EUR",
@@ -151,12 +151,12 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes today · High impact",
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "quote_key_event": null,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
         "EUR: No major event in focus",
-        "USD: The Fed is in focus"
+        "USD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
@@ -186,12 +186,12 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes today · High impact",
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "quote_key_event": null,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
         "GBP: No major event in focus",
-        "USD: The Fed is in focus"
+        "USD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
@@ -220,12 +220,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "FOMC Meeting Minutes today · High impact",
+      "base_key_event": null,
       "quote_key_event": null,
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
-        "USD: The Fed is in focus",
+        "USD: No major event in focus",
         "JPY: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -255,12 +255,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "FOMC Meeting Minutes today · High impact",
+      "base_key_event": null,
       "quote_key_event": null,
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
-        "USD: The Fed is in focus",
+        "USD: No major event in focus",
         "CHF: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -291,12 +291,12 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes today · High impact",
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "quote_key_event": null,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
         "AUD: No major event in focus",
-        "USD: The Fed is in focus"
+        "USD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
@@ -325,12 +325,12 @@
       "directional_state": "Mixed",
       "base_label": "Neutral",
       "quote_label": "Neutral",
-      "base_key_event": "FOMC Meeting Minutes today · High impact",
+      "base_key_event": null,
       "quote_key_event": null,
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
-        "USD: The Fed is in focus",
+        "USD: No major event in focus",
         "CAD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
@@ -361,12 +361,12 @@
       "base_label": "Neutral",
       "quote_label": "Neutral",
       "base_key_event": null,
-      "quote_key_event": "FOMC Meeting Minutes today · High impact",
-      "has_key_event": true,
-      "narrative_focus_match": true,
+      "quote_key_event": null,
+      "has_key_event": false,
+      "narrative_focus_match": false,
       "drivers": [
         "NZD: No major event in focus",
-        "USD: The Fed is in focus"
+        "USD: No major event in focus"
       ],
       "takeaway": "The two currencies do not show a clean macro contrast right now",
       "narrative": {
@@ -843,20 +843,5 @@
       "what_changes_this": "A clearer shift in one side would make the pair easier to read."
     }
   ],
-  "lucid_events": [
-    {
-      "date": "2026-12-30",
-      "currency": "USD",
-      "title": "FOMC Meeting Minutes",
-      "event_type": "FOMC",
-      "importance": "high",
-      "timing_label": "Today",
-      "is_today": true,
-      "is_cb_speech": false,
-      "speaker": null,
-      "why_it_matters": "The Fed can change how attractive the dollar feels",
-      "market_focus": "Whether rates stay high and how the Fed describes the economy",
-      "insight": "The tone matters because it shapes what investors expect next"
-    }
-  ]
+  "lucid_events": []
 }
